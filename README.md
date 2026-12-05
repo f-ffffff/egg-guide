@@ -4,7 +4,7 @@
 
 ## 다운로드
 
-[최신 배포 페이지](https://github.com/F-RR/egg-guide/releases/latest)
+[최신 배포 페이지](https://github.com/f-ffffff/egg-guide/releases/latest)
 
 - **실행용:** `EggGuide-0.4.0-win64.zip` 전체를 풀고 `EggGuide.exe` 실행. Python 설치 불필요. `_internal` 폴더를 함께 유지하세요. Windows 10/11 64비트용입니다.
 - **전체 소스:** 같은 페이지의 `EggGuide-0.4.0-source.zip`. 실행·빌드에 필요한 소스와 정적 자료를 포함합니다.
