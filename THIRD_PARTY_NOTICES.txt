@@ -1,0 +1,16 @@
+자료와 제3자 구성요소
+
+지도 인식 코드 locator.py / capture.py / tls.py:
+프로밀리아 가이드, MIT License. 원문은 _internal/licenses/azprguide-MIT.txt.
+사이트: https://azprguide.xyz/
+지도 이미지와 지도 변환 메타데이터는 해당 사이트의 캐시 자료입니다.
+지도 이미지에 MIT 라이선스가 적용된다고 주장하지 않습니다.
+
+알 후보 좌표, 최소한의 지도 변환 수치, 미니맵 시야 인식 템플릿:
+Azur Promilia 클라이언트 자료에서 추출·정리했습니다.
+게임 이미지 및 게임 자료의 권리는 각 권리자에게 있습니다.
+공식 프로그램이 아니며 게임사 또는 지도 사이트의 승인을 의미하지 않습니다.
+
+Python, Tcl/Tk, NumPy, Pillow, OpenCV, certifi 등 실행 구성요소의 라이선스는
+_internal/licenses 및 구성요소에 동봉된 LICENSE/NOTICE 파일을 확인하세요.
+PyInstaller 부트로더 및 제3자 코드의 고지는 유지합니다.
